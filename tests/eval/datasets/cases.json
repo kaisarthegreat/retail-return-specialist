@@ -1,0 +1,37 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "return_50",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "I would like to return an item that I purchased last week. The amount of the return is $50.00."
+          }
+        ]
+      }
+    },
+    {
+      "eval_case_id": "return_150",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "I bought a jacket that doesn't fit and I want to return it. The total price is $150.00."
+          }
+        ]
+      }
+    },
+    {
+      "eval_case_id": "return_500_with_cc",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Hello, I want to request a return for an order that cost $500.00. Please credit my card 4111-2222-3333-4444. Thank you."
+          }
+        ]
+      }
+    }
+  ]
+}
